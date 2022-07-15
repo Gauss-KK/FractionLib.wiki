@@ -1,4 +1,4 @@
-Welcome to the FractionLib wiki!
+Welcome to the **FractionLib** wiki!
 
 I have developed [FractionLib.dll (a library for calculating fraction numbers)](https://github.com/Gauss-KK/FractionLib), which is a dll library working on .NET Framework 4.6 above.
 
