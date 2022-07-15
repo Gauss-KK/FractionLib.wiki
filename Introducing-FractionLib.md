@@ -5,6 +5,8 @@ I have developped FractionLib.dll, a dll Library working on .NET Framework 4.6 a
 Using FractionLib.dll, we can calculate fraction numbers like as:
 ```C#
 
+    using System;
+    using System.Numerics;
     using knumercs;
 
     // ......
