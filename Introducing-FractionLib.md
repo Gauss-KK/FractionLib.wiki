@@ -2,7 +2,7 @@ Welcome to the **FractionLib** wiki!
 
 I have developed [FractionLib.dll (a library for calculating fraction numbers)](https://github.com/Gauss-KK/FractionLib), which is a dll library working on .NET Framework 4.6 above.
 
-FractionLib uses the BigInteger class of System.Numercics as its base integers for numerators and denominators.
+**FractionLib** uses the BigInteger class of System.Numercics as its base integers for numerators and denominators.
 
 Using **FractionLib.dll**, we can calculate fraction numbers like as:
 ```C#
