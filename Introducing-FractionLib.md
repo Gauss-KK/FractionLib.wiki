@@ -1,8 +1,8 @@
 Welcome to the FractionLib wiki!
 
-I have developped FractionLib.dll, a dll Library working on .NET Framework 4.6 above.
+I have developed [FractionLib.dll (a library for calculating fraction numbers)](https://github.com/Gauss-KK/FractionLib), which is a dll library working on .NET Framework 4.6 above.
 
-Using FractionLib.dll, we can calculate fraction numbers like as:
+Using **FractionLib.dll**, we can calculate fraction numbers like as:
 ```C#
 
     using System;
