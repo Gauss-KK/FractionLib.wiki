@@ -19,6 +19,7 @@ Using **FractionLib.dll**, we can calculate fraction numbers like as:
     MyFraction f1 = new MyFraction(0.1);
     MyFraction zero = new MyFraction(0, 1);
     Console.WriteLine("f3 - f2 - f1 = {0}    Is f3 - f2 - f1 a fraction zero ? {1}", f3 - f2 - f1, f3 - f2 - f1 == zero);
+    Console.WriteLine("0.3 - 0.2 - 0.1 = {0}", 0.3 - 0.2 - 0.1);   // Output is-2.77555756156289E-17
 
 ```
 
